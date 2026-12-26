@@ -2,7 +2,7 @@
 
 **Cliente não oficial para HaxBall, desenvolvido para PCs modestos.**
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1.0-blue)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1.1-blue)
 ![Plataforma](https://img.shields.io/badge/Windows-x64-0078D6)
 ![Distribuição](https://img.shields.io/badge/distribui%C3%A7%C3%A3o-port%C3%A1til-green)
 

@@ -14,8 +14,8 @@ Acesse a aba [Releases](../../releases/latest) e escolha uma das versões:
 
 | Versão | Arquivo | Características |
 |---|---|---|
-| Portable | `FaithfullClient-v1.1.0-win64-Portable.exe` | Executável único; extrai os arquivos a cada abertura. |
-| Pasta | `FaithfullClient-v1.1.0-win64.zip` | Extração única; inicialização mais rápida. |
+| Portable | `FaithfulClient-v1.1.0-win64-Portable.exe` | Executável único; extrai os arquivos a cada abertura. |
+| Pasta | `FaithfulClient-v1.1.0-win64.zip` | Extração única; inicialização mais rápida. |
 
 **Recomendação:** use a versão em pasta em computadores com armazenamento eMMC ou quando quiser abrir o cliente mais rapidamente.
 

@@ -1,4 +1,4 @@
-# Faithfull Client
+# Faithful Client
 
 **Cliente não oficial para HaxBall, desenvolvido para PCs modestos.**
 
@@ -6,7 +6,7 @@
 ![Plataforma](https://img.shields.io/badge/Windows-x64-0078D6)
 ![Distribuição](https://img.shields.io/badge/distribui%C3%A7%C3%A3o-port%C3%A1til-green)
 
-O Faithfull Client é um cliente independente para HaxBall, construído com Electron. Este repositório é dedicado à distribuição das versões portáteis para Windows.
+O Faithful Client é um cliente independente para HaxBall, construído com Electron. Este repositório é dedicado à distribuição das versões portáteis para Windows.
 
 ## Download
 
@@ -29,7 +29,7 @@ Acesse a aba [Releases](../../releases/latest) e escolha uma das versões:
 ### Versão em pasta
 1. Baixe o arquivo `.zip`.
 2. Extraia todo o conteúdo para uma pasta.
-3. Abra `Faithfull Client.exe` dentro da pasta extraída.
+3. Abra `Faithful Client.exe` dentro da pasta extraída.
 
 Não é necessário instalar Node.js para utilizar o cliente. Não execute o programa diretamente de dentro do ZIP.
 
